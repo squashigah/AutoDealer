@@ -1,0 +1,16 @@
+[
+  {
+    "_id": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    },
+    "name": "Harewood Auto Group",
+    "phone": "+12505550101",
+    "email": "info@harewoodauto.com",
+    "address": {
+      "street": "100 Harbour Road",
+      "city": "Nanaimo",
+      "province": "BC",
+      "postalCode": "V9R 5K4"
+    }
+  }
+]

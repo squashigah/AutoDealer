@@ -1,0 +1,82 @@
+[
+  {
+    "_id": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "firstName": "Maria",
+    "lastName": "Perez",
+    "email": "maria.perez@harewoodauto.com",
+    "phone": "+12505550196",
+    "position": "Sales Consultant",
+    "hireDate": {
+      "$date": "2025-06-01T00:00:00Z"
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "firstName": "Rob",
+    "lastName": "Marshall",
+    "email": "rob.marshall@harewoodauto.com",
+    "phone": "+12505550103",
+    "position": "Sales Consultant",
+    "hireDate": {
+      "$date": "2024-03-15T00:00:00Z"
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "firstName": "Clinton",
+    "lastName": "Quaye",
+    "email": "clinton.quaye@harewoodauto.com",
+    "phone": "+12505550104",
+    "position": "Sales Consultant",
+    "hireDate": {
+      "$date": "2023-08-10T00:00:00Z"
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "firstName": "Lucia",
+    "lastName": "Caminos",
+    "email": "lucia.caminos@harewoodauto.com",
+    "phone": "+12505550105",
+    "position": "Senior Sales Consultant",
+    "hireDate": {
+      "$date": "2022-01-20T00:00:00Z"
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "firstName": "Jason",
+    "lastName": "Duval",
+    "email": "jason.duval@harewoodauto.com",
+    "phone": "+12505550106",
+    "position": "Sales Consultant",
+    "hireDate": {
+      "$date": "2025-02-12T00:00:00Z"
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  }
+]

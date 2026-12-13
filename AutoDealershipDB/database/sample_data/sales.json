@@ -1,0 +1,5172 @@
+[
+  {
+    "_id": {
+      "$oid": "6af8c7a2b9c10b53b166f575"
+    },
+    "saleDate": {
+      "$date": "2026-11-14T20:42:10.612Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "44000.00"
+    },
+    "vehicle_REF": {
+      "$oid": "6af7ccddb9c10b53b166f572"
+    },
+    "customer_REF": {
+      "$oid": "6af7d400b9c10b53b166f573"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "FIN-2026-0015"
+    },
+    "customerSnapshot": {
+      "firstName": "Sarah",
+      "lastName": "Walker"
+    },
+    "vehicleSnapshot": {
+      "VIN": "1FTFW1E50NFA12345",
+      "make": "Ford",
+      "model": "F-150",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000000"
+    },
+    "saleDate": {
+      "$date": "2025-06-03T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "31300.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000000"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000000"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00001"
+    },
+    "customerSnapshot": {
+      "firstName": "Amelia",
+      "lastName": "Chen"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000001",
+      "make": "Ford",
+      "model": "F-150",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000001"
+    },
+    "saleDate": {
+      "$date": "2025-01-18T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "17000.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000001"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000001"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Noah",
+      "lastName": "Wong"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000002",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000002"
+    },
+    "saleDate": {
+      "$date": "2025-02-04T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "21700.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000002"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000002"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00003"
+    },
+    "customerSnapshot": {
+      "firstName": "Olivia",
+      "lastName": "Johnson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000003",
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000003"
+    },
+    "saleDate": {
+      "$date": "2025-02-21T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "33150.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000003"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000003"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00004"
+    },
+    "customerSnapshot": {
+      "firstName": "Liam",
+      "lastName": "Young"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000004",
+      "make": "Toyota",
+      "model": "RAV4",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000004"
+    },
+    "saleDate": {
+      "$date": "2025-03-10T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "32100.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000004"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000004"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Emma",
+      "lastName": "Adams"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000005",
+      "make": "Honda",
+      "model": "CR-V",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000005"
+    },
+    "saleDate": {
+      "$date": "2025-06-17T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "24050.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000005"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000005"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00006"
+    },
+    "customerSnapshot": {
+      "firstName": "Oliver",
+      "lastName": "Martin"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000006",
+      "make": "Mazda",
+      "model": "CX-5",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000006"
+    },
+    "saleDate": {
+      "$date": "2025-04-13T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "26750.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000006"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000006"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00007"
+    },
+    "customerSnapshot": {
+      "firstName": "Ava",
+      "lastName": "Lee"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000007",
+      "make": "Subaru",
+      "model": "Outback",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000007"
+    },
+    "saleDate": {
+      "$date": "2025-04-30T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "35450.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000007"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000007"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Elijah",
+      "lastName": "Reid"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000008",
+      "make": "Tesla",
+      "model": "Model 3",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000008"
+    },
+    "saleDate": {
+      "$date": "2025-05-17T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "29900.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000008"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000008"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00009"
+    },
+    "customerSnapshot": {
+      "firstName": "Sophia",
+      "lastName": "Hill"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000009",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000009"
+    },
+    "saleDate": {
+      "$date": "2025-06-03T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "23350.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000009"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000009"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00010"
+    },
+    "customerSnapshot": {
+      "firstName": "Lucas",
+      "lastName": "Brown"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000010",
+      "make": "Nissan",
+      "model": "Leaf",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000000a"
+    },
+    "saleDate": {
+      "$date": "2025-06-20T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "33800.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000000a"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000000a"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Mia",
+      "lastName": "Nguyen"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000011",
+      "make": "Ford",
+      "model": "Transit",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000000b"
+    },
+    "saleDate": {
+      "$date": "2025-07-07T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "23000.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000000b"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000000b"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00012"
+    },
+    "customerSnapshot": {
+      "firstName": "Mason",
+      "lastName": "Fraser"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000012",
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000000c"
+    },
+    "saleDate": {
+      "$date": "2025-07-24T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "37200.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000000c"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000000c"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00013"
+    },
+    "customerSnapshot": {
+      "firstName": "Charlotte",
+      "lastName": "Morgan"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000013",
+      "make": "Ford",
+      "model": "F-150",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000000d"
+    },
+    "saleDate": {
+      "$date": "2025-08-10T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "20650.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000000d"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000000d"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Ethan",
+      "lastName": "Patel"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000014",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000000e"
+    },
+    "saleDate": {
+      "$date": "2025-08-27T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "25100.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000000e"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000000e"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00015"
+    },
+    "customerSnapshot": {
+      "firstName": "Isla",
+      "lastName": "Anderson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000015",
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000000f"
+    },
+    "saleDate": {
+      "$date": "2025-09-13T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "32050.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000000f"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000000f"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00016"
+    },
+    "customerSnapshot": {
+      "firstName": "Logan",
+      "lastName": "Ahmed"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000016",
+      "make": "Toyota",
+      "model": "RAV4",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000010"
+    },
+    "saleDate": {
+      "$date": "2025-09-30T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "28250.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000010"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000010"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Aria",
+      "lastName": "Walker"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000017",
+      "make": "Honda",
+      "model": "CR-V",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000011"
+    },
+    "saleDate": {
+      "$date": "2025-10-17T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "26200.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000011"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000011"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00018"
+    },
+    "customerSnapshot": {
+      "firstName": "Aiden",
+      "lastName": "Baker"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000018",
+      "make": "Mazda",
+      "model": "CX-5",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000012"
+    },
+    "saleDate": {
+      "$date": "2025-11-03T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "28650.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000012"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000012"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00019"
+    },
+    "customerSnapshot": {
+      "firstName": "Chloe",
+      "lastName": "Thompson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000019",
+      "make": "Subaru",
+      "model": "Outback",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000013"
+    },
+    "saleDate": {
+      "$date": "2025-11-20T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "38100.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000013"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000013"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Leo",
+      "lastName": "Clark"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000020",
+      "make": "Tesla",
+      "model": "Model 3",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000014"
+    },
+    "saleDate": {
+      "$date": "2025-12-07T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "25050.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000014"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000014"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00021"
+    },
+    "customerSnapshot": {
+      "firstName": "Grace",
+      "lastName": "Kim"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000021",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000015"
+    },
+    "saleDate": {
+      "$date": "2025-12-24T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "23000.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000015"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000015"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00022"
+    },
+    "customerSnapshot": {
+      "firstName": "Owen",
+      "lastName": "Green"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000022",
+      "make": "Nissan",
+      "model": "Leaf",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000016"
+    },
+    "saleDate": {
+      "$date": "2026-01-10T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "39200.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000016"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000016"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Zoe",
+      "lastName": "Singh"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000023",
+      "make": "Ford",
+      "model": "Transit",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000017"
+    },
+    "saleDate": {
+      "$date": "2026-01-27T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "32400.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000017"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000017"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00024"
+    },
+    "customerSnapshot": {
+      "firstName": "Jack",
+      "lastName": "Taylor"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000024",
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000018"
+    },
+    "saleDate": {
+      "$date": "2026-02-13T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "42100.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000018"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000018"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2026-00025"
+    },
+    "customerSnapshot": {
+      "firstName": "Nora",
+      "lastName": "Bennett"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000025",
+      "make": "Ford",
+      "model": "F-150",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000019"
+    },
+    "saleDate": {
+      "$date": "2026-03-02T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "13800.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000019"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000019"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Henry",
+      "lastName": "Evans"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000026",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000001a"
+    },
+    "saleDate": {
+      "$date": "2026-03-19T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "15250.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000001a"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000001a"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00027"
+    },
+    "customerSnapshot": {
+      "firstName": "Layla",
+      "lastName": "Wilson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000027",
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000001b"
+    },
+    "saleDate": {
+      "$date": "2026-04-05T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "34950.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000001b"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000001b"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2026-00028"
+    },
+    "customerSnapshot": {
+      "firstName": "Daniel",
+      "lastName": "Campbell"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000028",
+      "make": "Toyota",
+      "model": "RAV4",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000001c"
+    },
+    "saleDate": {
+      "$date": "2026-04-22T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "32650.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000001c"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000001c"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Ella",
+      "lastName": "Scott"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000029",
+      "make": "Honda",
+      "model": "CR-V",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000001d"
+    },
+    "saleDate": {
+      "$date": "2026-05-09T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "29350.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000001d"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000001d"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00030"
+    },
+    "customerSnapshot": {
+      "firstName": "Samuel",
+      "lastName": "Lewis"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000030",
+      "make": "Mazda",
+      "model": "CX-5",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000001e"
+    },
+    "saleDate": {
+      "$date": "2026-05-26T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "26550.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000001e"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000001e"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2026-00031"
+    },
+    "customerSnapshot": {
+      "firstName": "Amelia",
+      "lastName": "Patel"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000031",
+      "make": "Subaru",
+      "model": "Outback",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000001f"
+    },
+    "saleDate": {
+      "$date": "2026-06-12T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "30500.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000001f"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000001f"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Noah",
+      "lastName": "Anderson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000032",
+      "make": "Tesla",
+      "model": "Model 3",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000020"
+    },
+    "saleDate": {
+      "$date": "2026-06-29T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "29200.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000020"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000020"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00033"
+    },
+    "customerSnapshot": {
+      "firstName": "Olivia",
+      "lastName": "Ahmed"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000033",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000021"
+    },
+    "saleDate": {
+      "$date": "2026-07-16T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "21650.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000021"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000021"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2026-00034"
+    },
+    "customerSnapshot": {
+      "firstName": "Liam",
+      "lastName": "Walker"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000034",
+      "make": "Nissan",
+      "model": "Leaf",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000022"
+    },
+    "saleDate": {
+      "$date": "2026-08-02T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "41850.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000022"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000022"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Emma",
+      "lastName": "Baker"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000035",
+      "make": "Ford",
+      "model": "Transit",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000023"
+    },
+    "saleDate": {
+      "$date": "2026-08-19T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "25050.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000023"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000023"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00036"
+    },
+    "customerSnapshot": {
+      "firstName": "Oliver",
+      "lastName": "Thompson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000036",
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000024"
+    },
+    "saleDate": {
+      "$date": "2026-09-05T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "36500.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000024"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000024"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2026-00037"
+    },
+    "customerSnapshot": {
+      "firstName": "Ava",
+      "lastName": "Clark"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000037",
+      "make": "Ford",
+      "model": "F-150",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000025"
+    },
+    "saleDate": {
+      "$date": "2026-09-22T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "14950.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000025"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000025"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Elijah",
+      "lastName": "Kim"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000038",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000026"
+    },
+    "saleDate": {
+      "$date": "2026-10-09T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "22650.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000026"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000026"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00039"
+    },
+    "customerSnapshot": {
+      "firstName": "Sophia",
+      "lastName": "Green"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000039",
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000027"
+    },
+    "saleDate": {
+      "$date": "2025-02-14T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "33350.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000027"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000027"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00040"
+    },
+    "customerSnapshot": {
+      "firstName": "Lucas",
+      "lastName": "Singh"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000040",
+      "make": "Toyota",
+      "model": "RAV4",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000028"
+    },
+    "saleDate": {
+      "$date": "2025-06-06T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "23800.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000028"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000028"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Mia",
+      "lastName": "Taylor"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000041",
+      "make": "Honda",
+      "model": "CR-V",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000029"
+    },
+    "saleDate": {
+      "$date": "2025-02-07T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "27500.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000029"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000029"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00042"
+    },
+    "customerSnapshot": {
+      "firstName": "Mason",
+      "lastName": "Bennett"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000042",
+      "make": "Mazda",
+      "model": "CX-5",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000002a"
+    },
+    "saleDate": {
+      "$date": "2025-02-24T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "28700.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000002a"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000002a"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00043"
+    },
+    "customerSnapshot": {
+      "firstName": "Charlotte",
+      "lastName": "Evans"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000043",
+      "make": "Subaru",
+      "model": "Outback",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000002b"
+    },
+    "saleDate": {
+      "$date": "2025-03-13T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "36400.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000002b"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000002b"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Ethan",
+      "lastName": "Wilson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000044",
+      "make": "Tesla",
+      "model": "Model 3",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000002c"
+    },
+    "saleDate": {
+      "$date": "2025-03-30T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "34350.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000002c"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000002c"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00045"
+    },
+    "customerSnapshot": {
+      "firstName": "Isla",
+      "lastName": "Campbell"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000045",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000002d"
+    },
+    "saleDate": {
+      "$date": "2025-06-20T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "16800.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000002d"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000002d"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00046"
+    },
+    "customerSnapshot": {
+      "firstName": "Logan",
+      "lastName": "Scott"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000046",
+      "make": "Nissan",
+      "model": "Leaf",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000002e"
+    },
+    "saleDate": {
+      "$date": "2025-05-03T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "34750.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000002e"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000002e"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Aria",
+      "lastName": "Lewis"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000047",
+      "make": "Ford",
+      "model": "Transit",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000002f"
+    },
+    "saleDate": {
+      "$date": "2025-05-20T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "27700.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000002f"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000002f"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00048"
+    },
+    "customerSnapshot": {
+      "firstName": "Aiden",
+      "lastName": "Chen"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000048",
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000030"
+    },
+    "saleDate": {
+      "$date": "2025-06-06T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "40900.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000030"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000030"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00049"
+    },
+    "customerSnapshot": {
+      "firstName": "Chloe",
+      "lastName": "Wong"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000049",
+      "make": "Ford",
+      "model": "F-150",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000031"
+    },
+    "saleDate": {
+      "$date": "2025-06-23T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "23850.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000031"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000031"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Leo",
+      "lastName": "Johnson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000050",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000032"
+    },
+    "saleDate": {
+      "$date": "2025-07-10T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "17800.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000032"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000032"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00051"
+    },
+    "customerSnapshot": {
+      "firstName": "Grace",
+      "lastName": "Young"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000051",
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000033"
+    },
+    "saleDate": {
+      "$date": "2025-07-27T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "30000.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000033"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000033"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00052"
+    },
+    "customerSnapshot": {
+      "firstName": "Owen",
+      "lastName": "Adams"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000052",
+      "make": "Toyota",
+      "model": "RAV4",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000034"
+    },
+    "saleDate": {
+      "$date": "2025-08-13T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "25950.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000034"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000034"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Zoe",
+      "lastName": "Martin"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000053",
+      "make": "Honda",
+      "model": "CR-V",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000035"
+    },
+    "saleDate": {
+      "$date": "2025-08-30T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "31150.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000035"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000035"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00054"
+    },
+    "customerSnapshot": {
+      "firstName": "Jack",
+      "lastName": "Lee"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000054",
+      "make": "Mazda",
+      "model": "CX-5",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000036"
+    },
+    "saleDate": {
+      "$date": "2025-09-16T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "32100.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000036"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000036"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00055"
+    },
+    "customerSnapshot": {
+      "firstName": "Nora",
+      "lastName": "Reid"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000055",
+      "make": "Subaru",
+      "model": "Outback",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000037"
+    },
+    "saleDate": {
+      "$date": "2025-10-03T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "27800.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000037"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000037"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Henry",
+      "lastName": "Hill"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000056",
+      "make": "Tesla",
+      "model": "Model 3",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000038"
+    },
+    "saleDate": {
+      "$date": "2025-10-20T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "26000.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000038"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000038"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00057"
+    },
+    "customerSnapshot": {
+      "firstName": "Layla",
+      "lastName": "Brown"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000057",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000039"
+    },
+    "saleDate": {
+      "$date": "2025-11-06T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "20450.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000039"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000039"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00058"
+    },
+    "customerSnapshot": {
+      "firstName": "Daniel",
+      "lastName": "Nguyen"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000058",
+      "make": "Nissan",
+      "model": "Leaf",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000003a"
+    },
+    "saleDate": {
+      "$date": "2025-11-23T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "38900.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000003a"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000003a"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Ella",
+      "lastName": "Fraser"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000059",
+      "make": "Ford",
+      "model": "Transit",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000003b"
+    },
+    "saleDate": {
+      "$date": "2025-12-10T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "33350.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000003b"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000003b"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00060"
+    },
+    "customerSnapshot": {
+      "firstName": "Samuel",
+      "lastName": "Morgan"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000060",
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000003c"
+    },
+    "saleDate": {
+      "$date": "2025-12-27T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "36050.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000003c"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000003c"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00061"
+    },
+    "customerSnapshot": {
+      "firstName": "Amelia",
+      "lastName": "Wilson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000061",
+      "make": "Ford",
+      "model": "F-150",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000003d"
+    },
+    "saleDate": {
+      "$date": "2026-01-13T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "16500.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000003d"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000003d"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Noah",
+      "lastName": "Campbell"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000062",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000003e"
+    },
+    "saleDate": {
+      "$date": "2026-01-30T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "20700.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000003e"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000003e"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00063"
+    },
+    "customerSnapshot": {
+      "firstName": "Olivia",
+      "lastName": "Scott"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000063",
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000003f"
+    },
+    "saleDate": {
+      "$date": "2026-02-16T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "33650.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000003f"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000003f"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2026-00064"
+    },
+    "customerSnapshot": {
+      "firstName": "Liam",
+      "lastName": "Lewis"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000064",
+      "make": "Toyota",
+      "model": "RAV4",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000040"
+    },
+    "saleDate": {
+      "$date": "2026-03-05T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "31600.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000040"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000040"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Emma",
+      "lastName": "Chen"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000065",
+      "make": "Honda",
+      "model": "CR-V",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000041"
+    },
+    "saleDate": {
+      "$date": "2026-03-22T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "21800.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000041"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000041"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00066"
+    },
+    "customerSnapshot": {
+      "firstName": "Oliver",
+      "lastName": "Wong"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000066",
+      "make": "Mazda",
+      "model": "CX-5",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000042"
+    },
+    "saleDate": {
+      "$date": "2026-04-08T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "26250.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000042"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000042"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2026-00067"
+    },
+    "customerSnapshot": {
+      "firstName": "Ava",
+      "lastName": "Johnson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000067",
+      "make": "Subaru",
+      "model": "Outback",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000043"
+    },
+    "saleDate": {
+      "$date": "2026-04-25T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "36950.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000043"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000043"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Elijah",
+      "lastName": "Young"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000068",
+      "make": "Tesla",
+      "model": "Model 3",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000044"
+    },
+    "saleDate": {
+      "$date": "2026-05-12T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "29900.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000044"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000044"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00069"
+    },
+    "customerSnapshot": {
+      "firstName": "Sophia",
+      "lastName": "Adams"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000069",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000045"
+    },
+    "saleDate": {
+      "$date": "2026-05-29T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "22600.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000045"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000045"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2026-00070"
+    },
+    "customerSnapshot": {
+      "firstName": "Lucas",
+      "lastName": "Martin"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000070",
+      "make": "Nissan",
+      "model": "Leaf",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000046"
+    },
+    "saleDate": {
+      "$date": "2026-06-15T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "35300.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000046"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000046"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Mia",
+      "lastName": "Lee"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000071",
+      "make": "Ford",
+      "model": "Transit",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000047"
+    },
+    "saleDate": {
+      "$date": "2026-07-02T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "29250.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000047"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000047"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00072"
+    },
+    "customerSnapshot": {
+      "firstName": "Mason",
+      "lastName": "Reid"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000072",
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000048"
+    },
+    "saleDate": {
+      "$date": "2026-07-19T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "36200.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000048"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000048"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2026-00073"
+    },
+    "customerSnapshot": {
+      "firstName": "Charlotte",
+      "lastName": "Hill"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000073",
+      "make": "Ford",
+      "model": "F-150",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000049"
+    },
+    "saleDate": {
+      "$date": "2026-08-05T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "19900.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000049"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000049"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Ethan",
+      "lastName": "Brown"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000074",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000004a"
+    },
+    "saleDate": {
+      "$date": "2026-08-22T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "24350.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000004a"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000004a"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00075"
+    },
+    "customerSnapshot": {
+      "firstName": "Isla",
+      "lastName": "Nguyen"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000075",
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000004b"
+    },
+    "saleDate": {
+      "$date": "2026-09-08T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "24800.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000004b"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000004b"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2026-00076"
+    },
+    "customerSnapshot": {
+      "firstName": "Logan",
+      "lastName": "Fraser"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000076",
+      "make": "Toyota",
+      "model": "RAV4",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000004c"
+    },
+    "saleDate": {
+      "$date": "2026-09-25T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "27500.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000004c"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000004c"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Aria",
+      "lastName": "Morgan"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000077",
+      "make": "Honda",
+      "model": "CR-V",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000004d"
+    },
+    "saleDate": {
+      "$date": "2026-10-12T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "27200.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000004d"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000004d"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00078"
+    },
+    "customerSnapshot": {
+      "firstName": "Aiden",
+      "lastName": "Patel"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000078",
+      "make": "Mazda",
+      "model": "CX-5",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000004e"
+    },
+    "saleDate": {
+      "$date": "2025-01-07T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "33400.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000004e"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000004e"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00079"
+    },
+    "customerSnapshot": {
+      "firstName": "Chloe",
+      "lastName": "Anderson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000079",
+      "make": "Subaru",
+      "model": "Outback",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000004f"
+    },
+    "saleDate": {
+      "$date": "2025-02-21T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "39600.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000004f"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000004f"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Leo",
+      "lastName": "Ahmed"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000080",
+      "make": "Tesla",
+      "model": "Model 3",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000050"
+    },
+    "saleDate": {
+      "$date": "2025-06-10T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "26050.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000050"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000050"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00081"
+    },
+    "customerSnapshot": {
+      "firstName": "Grace",
+      "lastName": "Walker"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000081",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000051"
+    },
+    "saleDate": {
+      "$date": "2025-02-27T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "18250.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000051"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000051"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00082"
+    },
+    "customerSnapshot": {
+      "firstName": "Owen",
+      "lastName": "Baker"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000082",
+      "make": "Nissan",
+      "model": "Leaf",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000052"
+    },
+    "saleDate": {
+      "$date": "2025-03-16T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "40200.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000052"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000052"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Zoe",
+      "lastName": "Thompson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000083",
+      "make": "Ford",
+      "model": "Transit",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000053"
+    },
+    "saleDate": {
+      "$date": "2025-04-02T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "33150.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000053"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000053"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00084"
+    },
+    "customerSnapshot": {
+      "firstName": "Jack",
+      "lastName": "Clark"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000084",
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000054"
+    },
+    "saleDate": {
+      "$date": "2025-04-19T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "42100.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000054"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000054"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00085"
+    },
+    "customerSnapshot": {
+      "firstName": "Nora",
+      "lastName": "Kim"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000085",
+      "make": "Ford",
+      "model": "F-150",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000055"
+    },
+    "saleDate": {
+      "$date": "2025-06-24T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "13000.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000055"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000055"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Henry",
+      "lastName": "Green"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000086",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000056"
+    },
+    "saleDate": {
+      "$date": "2025-05-23T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "17000.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000056"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000056"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00087"
+    },
+    "customerSnapshot": {
+      "firstName": "Layla",
+      "lastName": "Singh"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000087",
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000057"
+    },
+    "saleDate": {
+      "$date": "2025-06-09T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "33200.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000057"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000057"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00088"
+    },
+    "customerSnapshot": {
+      "firstName": "Daniel",
+      "lastName": "Taylor"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000088",
+      "make": "Toyota",
+      "model": "RAV4",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000058"
+    },
+    "saleDate": {
+      "$date": "2025-06-26T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "32900.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000058"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000058"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Ella",
+      "lastName": "Bennett"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000089",
+      "make": "Honda",
+      "model": "CR-V",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000059"
+    },
+    "saleDate": {
+      "$date": "2025-07-13T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "31850.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000059"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000059"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00090"
+    },
+    "customerSnapshot": {
+      "firstName": "Samuel",
+      "lastName": "Evans"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000090",
+      "make": "Mazda",
+      "model": "CX-5",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000005a"
+    },
+    "saleDate": {
+      "$date": "2025-07-30T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "24300.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000005a"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000005a"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00091"
+    },
+    "customerSnapshot": {
+      "firstName": "Amelia",
+      "lastName": "Brown"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000091",
+      "make": "Subaru",
+      "model": "Outback",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000005b"
+    },
+    "saleDate": {
+      "$date": "2025-08-16T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "32750.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000005b"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000005b"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Noah",
+      "lastName": "Nguyen"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000092",
+      "make": "Tesla",
+      "model": "Model 3",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000005c"
+    },
+    "saleDate": {
+      "$date": "2025-09-02T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "28200.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000005c"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000005c"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00093"
+    },
+    "customerSnapshot": {
+      "firstName": "Olivia",
+      "lastName": "Fraser"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000093",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000005d"
+    },
+    "saleDate": {
+      "$date": "2025-09-19T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "20900.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000005d"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000005d"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00094"
+    },
+    "customerSnapshot": {
+      "firstName": "Liam",
+      "lastName": "Morgan"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000094",
+      "make": "Nissan",
+      "model": "Leaf",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000005e"
+    },
+    "saleDate": {
+      "$date": "2025-10-06T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "39850.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000005e"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000005e"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Emma",
+      "lastName": "Patel"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000095",
+      "make": "Ford",
+      "model": "Transit",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000005f"
+    },
+    "saleDate": {
+      "$date": "2025-10-23T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "22550.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000005f"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000005f"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00096"
+    },
+    "customerSnapshot": {
+      "firstName": "Oliver",
+      "lastName": "Anderson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000096",
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000060"
+    },
+    "saleDate": {
+      "$date": "2025-11-09T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "36500.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000060"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000060"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00097"
+    },
+    "customerSnapshot": {
+      "firstName": "Ava",
+      "lastName": "Ahmed"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000097",
+      "make": "Ford",
+      "model": "F-150",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000061"
+    },
+    "saleDate": {
+      "$date": "2025-11-26T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "15200.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000061"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000061"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Elijah",
+      "lastName": "Walker"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000098",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000062"
+    },
+    "saleDate": {
+      "$date": "2025-12-13T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "17900.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000062"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000062"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00099"
+    },
+    "customerSnapshot": {
+      "firstName": "Sophia",
+      "lastName": "Baker"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000099",
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000063"
+    },
+    "saleDate": {
+      "$date": "2025-12-30T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "37100.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000063"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000063"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00100"
+    },
+    "customerSnapshot": {
+      "firstName": "Lucas",
+      "lastName": "Thompson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000100",
+      "make": "Toyota",
+      "model": "RAV4",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000064"
+    },
+    "saleDate": {
+      "$date": "2026-01-16T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "24300.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000064"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000000"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Amelia",
+      "lastName": "Chen"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000101",
+      "make": "Honda",
+      "model": "CR-V",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000065"
+    },
+    "saleDate": {
+      "$date": "2026-02-02T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "25000.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000065"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000001"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00102"
+    },
+    "customerSnapshot": {
+      "firstName": "Noah",
+      "lastName": "Wong"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000102",
+      "make": "Mazda",
+      "model": "CX-5",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000066"
+    },
+    "saleDate": {
+      "$date": "2026-02-19T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "28700.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000066"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000002"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2026-00103"
+    },
+    "customerSnapshot": {
+      "firstName": "Olivia",
+      "lastName": "Johnson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000103",
+      "make": "Subaru",
+      "model": "Outback",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000067"
+    },
+    "saleDate": {
+      "$date": "2026-03-08T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "33400.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000067"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000003"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Liam",
+      "lastName": "Young"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000104",
+      "make": "Tesla",
+      "model": "Model 3",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000068"
+    },
+    "saleDate": {
+      "$date": "2026-03-25T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "30600.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000068"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000004"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00105"
+    },
+    "customerSnapshot": {
+      "firstName": "Emma",
+      "lastName": "Adams"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000105",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000069"
+    },
+    "saleDate": {
+      "$date": "2026-04-11T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "18300.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000069"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000005"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2026-00106"
+    },
+    "customerSnapshot": {
+      "firstName": "Oliver",
+      "lastName": "Martin"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000106",
+      "make": "Nissan",
+      "model": "Leaf",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000006a"
+    },
+    "saleDate": {
+      "$date": "2026-04-28T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "39250.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000006a"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000006"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Ava",
+      "lastName": "Lee"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000107",
+      "make": "Ford",
+      "model": "Transit",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000006b"
+    },
+    "saleDate": {
+      "$date": "2026-05-15T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "26450.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000006b"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000007"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00108"
+    },
+    "customerSnapshot": {
+      "firstName": "Elijah",
+      "lastName": "Reid"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000108",
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000006c"
+    },
+    "saleDate": {
+      "$date": "2026-06-01T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "35400.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000006c"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000008"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2026-00109"
+    },
+    "customerSnapshot": {
+      "firstName": "Sophia",
+      "lastName": "Hill"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000109",
+      "make": "Ford",
+      "model": "F-150",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000006d"
+    },
+    "saleDate": {
+      "$date": "2026-06-18T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "21100.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000006d"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000009"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Lucas",
+      "lastName": "Brown"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000110",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000006e"
+    },
+    "saleDate": {
+      "$date": "2026-07-05T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "14800.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000006e"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000000a"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00111"
+    },
+    "customerSnapshot": {
+      "firstName": "Mia",
+      "lastName": "Nguyen"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000111",
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000006f"
+    },
+    "saleDate": {
+      "$date": "2026-07-22T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "32750.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000006f"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000000b"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2026-00112"
+    },
+    "customerSnapshot": {
+      "firstName": "Mason",
+      "lastName": "Fraser"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000112",
+      "make": "Toyota",
+      "model": "RAV4",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000070"
+    },
+    "saleDate": {
+      "$date": "2026-08-08T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "27700.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000070"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000000c"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Charlotte",
+      "lastName": "Morgan"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000113",
+      "make": "Honda",
+      "model": "CR-V",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000071"
+    },
+    "saleDate": {
+      "$date": "2026-08-25T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "30900.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000071"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000000d"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00114"
+    },
+    "customerSnapshot": {
+      "firstName": "Ethan",
+      "lastName": "Patel"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000114",
+      "make": "Mazda",
+      "model": "CX-5",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000072"
+    },
+    "saleDate": {
+      "$date": "2026-09-11T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "35350.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000072"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000000e"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2026-00115"
+    },
+    "customerSnapshot": {
+      "firstName": "Isla",
+      "lastName": "Anderson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000115",
+      "make": "Subaru",
+      "model": "Outback",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000073"
+    },
+    "saleDate": {
+      "$date": "2026-09-28T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "28300.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000073"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000000f"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Logan",
+      "lastName": "Ahmed"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000116",
+      "make": "Tesla",
+      "model": "Model 3",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000074"
+    },
+    "saleDate": {
+      "$date": "2026-10-15T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "27750.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000074"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000010"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2026-00117"
+    },
+    "customerSnapshot": {
+      "firstName": "Aria",
+      "lastName": "Walker"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000117",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000075"
+    },
+    "saleDate": {
+      "$date": "2025-01-10T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "23950.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000075"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000011"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00118"
+    },
+    "customerSnapshot": {
+      "firstName": "Aiden",
+      "lastName": "Baker"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000118",
+      "make": "Nissan",
+      "model": "Leaf",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000076"
+    },
+    "saleDate": {
+      "$date": "2025-01-27T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "37900.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000076"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000012"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Chloe",
+      "lastName": "Thompson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000119",
+      "make": "Ford",
+      "model": "Transit",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000077"
+    },
+    "saleDate": {
+      "$date": "2025-02-13T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "32100.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000077"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000013"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00120"
+    },
+    "customerSnapshot": {
+      "firstName": "Leo",
+      "lastName": "Clark"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000120",
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000078"
+    },
+    "saleDate": {
+      "$date": "2025-06-13T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "32050.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000078"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000014"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00121"
+    },
+    "customerSnapshot": {
+      "firstName": "Grace",
+      "lastName": "Kim"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000121",
+      "make": "Ford",
+      "model": "F-150",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000079"
+    },
+    "saleDate": {
+      "$date": "2025-03-19T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "15250.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000079"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000015"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Owen",
+      "lastName": "Green"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000122",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000007a"
+    },
+    "saleDate": {
+      "$date": "2025-04-05T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "17700.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000007a"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000016"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00123"
+    },
+    "customerSnapshot": {
+      "firstName": "Zoe",
+      "lastName": "Singh"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000123",
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000007b"
+    },
+    "saleDate": {
+      "$date": "2025-04-22T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "34150.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000007b"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000017"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00124"
+    },
+    "customerSnapshot": {
+      "firstName": "Jack",
+      "lastName": "Taylor"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000124",
+      "make": "Toyota",
+      "model": "RAV4",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000007c"
+    },
+    "saleDate": {
+      "$date": "2025-05-09T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "32850.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000007c"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000018"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Nora",
+      "lastName": "Bennett"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000125",
+      "make": "Honda",
+      "model": "CR-V",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000007d"
+    },
+    "saleDate": {
+      "$date": "2025-06-27T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "22050.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000007d"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000019"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00126"
+    },
+    "customerSnapshot": {
+      "firstName": "Henry",
+      "lastName": "Evans"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000126",
+      "make": "Mazda",
+      "model": "CX-5",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000007e"
+    },
+    "saleDate": {
+      "$date": "2025-06-12T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "29250.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000007e"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000001a"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00127"
+    },
+    "customerSnapshot": {
+      "firstName": "Layla",
+      "lastName": "Wilson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000127",
+      "make": "Subaru",
+      "model": "Outback",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000007f"
+    },
+    "saleDate": {
+      "$date": "2025-06-29T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "34200.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000007f"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000001b"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Daniel",
+      "lastName": "Campbell"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000128",
+      "make": "Tesla",
+      "model": "Model 3",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000080"
+    },
+    "saleDate": {
+      "$date": "2025-07-16T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "33150.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000080"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000001c"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00129"
+    },
+    "customerSnapshot": {
+      "firstName": "Ella",
+      "lastName": "Scott"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000129",
+      "make": "Hyundai",
+      "model": "Kona Electric",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000081"
+    },
+    "saleDate": {
+      "$date": "2025-08-02T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "22100.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000081"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000001d"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00130"
+    },
+    "customerSnapshot": {
+      "firstName": "Samuel",
+      "lastName": "Lewis"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000130",
+      "make": "Nissan",
+      "model": "Leaf",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000082"
+    },
+    "saleDate": {
+      "$date": "2025-08-19T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "39050.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000082"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000001e"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Amelia",
+      "lastName": "Patel"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000131",
+      "make": "Ford",
+      "model": "Transit",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000083"
+    },
+    "saleDate": {
+      "$date": "2025-09-05T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "27250.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000083"
+    },
+    "customer_REF": {
+      "$oid": "a4852026030000000000001f"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00132"
+    },
+    "customerSnapshot": {
+      "firstName": "Noah",
+      "lastName": "Anderson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000132",
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000084"
+    },
+    "saleDate": {
+      "$date": "2025-09-22T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "37700.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000084"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000020"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00133"
+    },
+    "customerSnapshot": {
+      "firstName": "Olivia",
+      "lastName": "Ahmed"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000133",
+      "make": "Ford",
+      "model": "F-150",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000085"
+    },
+    "saleDate": {
+      "$date": "2025-10-09T10:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "21650.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000085"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000021"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Liam",
+      "lastName": "Walker"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000134",
+      "make": "Toyota",
+      "model": "Corolla",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000086"
+    },
+    "saleDate": {
+      "$date": "2025-10-26T11:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "21850.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000086"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000022"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00135"
+    },
+    "customerSnapshot": {
+      "firstName": "Emma",
+      "lastName": "Baker"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000135",
+      "make": "Honda",
+      "model": "Civic",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000087"
+    },
+    "saleDate": {
+      "$date": "2025-11-12T12:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "28300.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000087"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000023"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c3b9b9c10b53b166f56d"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2025-00136"
+    },
+    "customerSnapshot": {
+      "firstName": "Oliver",
+      "lastName": "Thompson"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000136",
+      "make": "Toyota",
+      "model": "RAV4",
+      "year": 2020
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000088"
+    },
+    "saleDate": {
+      "$date": "2025-11-29T13:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "26750.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000088"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000024"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56e"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Ava",
+      "lastName": "Clark"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000137",
+      "make": "Honda",
+      "model": "CR-V",
+      "year": 2021
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a48520260500000000000089"
+    },
+    "saleDate": {
+      "$date": "2025-12-16T14:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "26450.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a48520260400000000000089"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000025"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f56f"
+    },
+    "payment": {
+      "method": "Bank Transfer",
+      "referenceNumber": "DEMO-2025-00138"
+    },
+    "customerSnapshot": {
+      "firstName": "Elijah",
+      "lastName": "Kim"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000138",
+      "make": "Mazda",
+      "model": "CX-5",
+      "year": 2022
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000008a"
+    },
+    "saleDate": {
+      "$date": "2026-01-02T15:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "29650.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000008a"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000026"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f570"
+    },
+    "payment": {
+      "method": "Financing",
+      "referenceNumber": "DEMO-2026-00139"
+    },
+    "customerSnapshot": {
+      "firstName": "Sophia",
+      "lastName": "Green"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000139",
+      "make": "Subaru",
+      "model": "Outback",
+      "year": 2023
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "a4852026050000000000008b"
+    },
+    "saleDate": {
+      "$date": "2026-01-19T16:00:00Z"
+    },
+    "salePrice": {
+      "$numberDecimal": "38350.00"
+    },
+    "vehicle_REF": {
+      "$oid": "a4852026040000000000008b"
+    },
+    "customer_REF": {
+      "$oid": "a48520260300000000000027"
+    },
+    "salesperson_REF": {
+      "$oid": "6af7c693b9c10b53b166f571"
+    },
+    "payment": {
+      "method": "Cash"
+    },
+    "customerSnapshot": {
+      "firstName": "Lucas",
+      "lastName": "Singh"
+    },
+    "vehicleSnapshot": {
+      "VIN": "CSTA4850000000140",
+      "make": "Tesla",
+      "model": "Model 3",
+      "year": 2024
+    },
+    "dealership_REF": {
+      "$oid": "6af7c299b9c10b53b166f56c"
+    }
+  }
+]
